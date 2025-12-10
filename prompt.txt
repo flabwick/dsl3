@@ -1,0 +1,1 @@
+You are an expert developer. Your job is to build according to the instructions in Phase #. Consider the progress that's already been made in the progress logs and build. Build with proper debugging and also write documentation a log entry in markdown.
